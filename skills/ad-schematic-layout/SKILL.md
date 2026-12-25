@@ -106,4 +106,4 @@ python scripts/native_ad.py compare reference.SchDoc final/X.SchDoc
 | 官方参考图来源和已经踩过的坑 | [sources-and-lessons.md](references/sources-and-lessons.md) |
 | Mac/Linux 交接、原生预览、哈希与波形比较 | [handoff.md](references/handoff.md) |
 
-本技能为专有商业授权，见 [LICENSE](LICENSE)；邮箱：chuankangkk1@gmail.com。
+本技能为专有商业授权，见 [LICENSE](LICENSE)；邮箱：<chuankangkk1@gmail.com>。

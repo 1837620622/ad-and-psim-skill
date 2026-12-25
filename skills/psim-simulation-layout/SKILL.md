@@ -117,4 +117,4 @@ python scripts/native_psim.py compare reference.csv final/waveforms/native.csv -
 | 官方参考与已验证的接口经验 | [sources-and-lessons.md](references/sources-and-lessons.md) |
 | Mac/Linux 交接、原生预览、哈希与波形比较 | [handoff.md](references/handoff.md) |
 
-本技能为专有商业授权，见 [LICENSE](LICENSE)；邮箱：chuankangkk1@gmail.com。
+本技能为专有商业授权，见 [LICENSE](LICENSE)；邮箱：<chuankangkk1@gmail.com>。

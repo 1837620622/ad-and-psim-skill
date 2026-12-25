@@ -15,7 +15,7 @@
 
 可以在 Claude Code、Codex、Gemini CLI、GitHub Copilot、Cursor、OpenCode 等 Agent 里作为技能使用，也可以作为 MCP 服务器接入任何支持 MCP 的客户端。
 
-> **专有商业授权，不是开源项目。** 使用、修改和集成需要书面授权，见 [LICENSE](LICENSE)。联系邮箱：**chuankangkk1@gmail.com**。
+> **专有商业授权，不是开源项目。** 使用、修改和集成需要书面授权，见 [LICENSE](LICENSE)。联系邮箱：**<chuankangkk1@gmail.com>**。
 
 | | AD 示例 | PSIM 示例 |
 | --- | --- | --- |
@@ -401,6 +401,6 @@ ad-and-psim-skill/
 
 本项目公开源码但**不是开源软件**，没有默认的免费使用或试用许可。法律和平台条款允许的浏览、fork 不受影响；其他使用、修改、集成和再分发需要书面授权，见 [LICENSE](LICENSE)。赞助本身不产生授权。
 
-- 邮箱：**chuankangkk1@gmail.com**，只接受赞助、商业合作和授权咨询。
+- 邮箱：**<chuankangkk1@gmail.com>**，只接受赞助、商业合作和授权咨询。
 - 问题反馈：[提交 Issue](https://github.com/1837620622/ad-and-psim-skill/issues/new/choose)，写清软件和 Agent 版本、复现步骤、日志；不要上传账号凭据或客户保密工程。
 - 第三方产品名称只用于说明兼容对象，不表示官方关联或背书，见 [第三方声明](THIRD_PARTY_NOTICES.md)。
