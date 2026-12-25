@@ -15,7 +15,7 @@ Two skills for AI coding agents: turn a plain-language request into an **editabl
 
 Use them as skills in Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor, OpenCode and others, or as an MCP server in any MCP client.
 
-> **Proprietary commercial project, not open source.** Use, modification and integration require written authorization; see [LICENSE](LICENSE). WeChat: **1837620622**.
+> **Proprietary commercial project, not open source.** Use, modification and integration require written authorization; see [LICENSE](LICENSE). Email: **chuankangkk1@gmail.com**.
 
 | | AD example | PSIM example |
 | --- | --- | --- |
@@ -404,6 +404,6 @@ Each skill directory is self-contained and works when copied into any agent's sk
 
 The source is public but this is **not open-source software**, and there is no default free-use or trial license. Viewing and forking allowed by law and platform terms are unaffected; other use, modification, integration and redistribution require written authorization under [LICENSE](LICENSE). Sponsorship alone grants no license.
 
-- WeChat: **1837620622**, for sponsorship, commercial cooperation and licensing only.
+- Email: **chuankangkk1@gmail.com**, for sponsorship, commercial cooperation and licensing only.
 - Problems: [open an issue](https://github.com/1837620622/ad-and-psim-skill/issues/new/choose) with software and agent versions, steps and logs. Do not upload credentials or confidential customer projects.
 - Product names identify compatibility targets only and imply no affiliation or endorsement; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
